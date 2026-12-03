@@ -1,8 +1,10 @@
 # 🌦️ Weather Forecast App
 <p align="center">
-  <img src="screenshots/weather-app.png" 
+  <img src="shecodeWeather-host/screenshots/Screenshot 2026-12-03 191724.png" 
        alt="Weather Forecast App Preview" 
-       width="800">
+       width="850"
+       style="border-radius: 24px ;"
+    >
 </p>
 
 A simple, responsive Weather Forecast Application built from scratch using **HTML, CSS, and JavaScript**. ☀️🌧️
