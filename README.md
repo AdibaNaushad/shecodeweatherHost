@@ -1,4 +1,9 @@
 # 🌦️ Weather Forecast App
+<p align="center">
+  <img src="screenshots/weather-app.png" 
+       alt="Weather Forecast App Preview" 
+       width="800">
+</p>
 
 A simple, responsive Weather Forecast Application built from scratch using **HTML, CSS, and JavaScript**. ☀️🌧️
 
