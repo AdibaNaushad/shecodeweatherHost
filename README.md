@@ -1,9 +1,8 @@
 # 🌦️ Weather Forecast App
 <p align="center">
-  <img src="shecodeWeather-host/screenshots/Screenshot 2026-12-03 191724.png" 
+  <img src="shecodeWeather-host/screenshots/Pastel Kolkata Weather Dashboard.png" 
        alt="Weather Forecast App Preview" 
        width="850"
-       style="border-radius: 24px ;"
     >
 </p>
 
